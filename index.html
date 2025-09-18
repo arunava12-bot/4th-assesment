@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beacon</title>
+
+    <!---------------------------------------- Link Swiper's CSS ----------------------------------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!------------------------------------------- bootstrap css  ------------------------------------------------------>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!------------------------------------------- font awesome cdn ------------------------------------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+        integrity="sha512-mXqwRsOznG7CS37KA7CLR1Fc72gfOgp7r8xaVdBKoBKhitcKI/mK+IamtZUf+FAkufXOvVTESu9lPsoQc+kFxg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+        integrity="sha512-mXqwRsOznG7CS37KA7CLR1Fc72gfOgp7r8xaVdBKoBKhitcKI/mK+IamtZUf+FAkufXOvVTESu9lPsoQc+kFxg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+        integrity="sha512-J2Gce+WmOttffHOrVKLTlzxIalPXUMDbSfn5ADqp8Vj9EngnjNHr+jjiL3ZB8muEzo+K51gU10X+0eGqGNL7QA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/regular.min.css"
+        integrity="sha512-wwQ/gaGbUFM5xDtqajxQCwISzM1GWLK1T3Ml4ZIIrQ3AciO7bDi9eRynkzdpXwiwGBmdpCgZqfVYeZu5UjVeCw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+        integrity="sha512-SRwBRtvmT+LZLST1GBrRec8GROqtjKU1NK23RKSpdL6IRzn2xPeOfBYSeIlc/9iXYagKB5IX6MyKZF1nq4a1fw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!------------------------------------------------ aos link ---------------------------------------------------------->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!------------------------------------------------ fab icon ----------------------------------------------------------->
+    <link rel="apple-touch-icon" sizes="180x180" href="./fav/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./fav/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./fav/favicon-16x16.png">
+    <link rel="manifest" href="./fav/site.webmanifest">
+
+    <!------------------------------------------------- css link ---------------------------------------------------------->
+    <link rel="stylesheet" href="./css/styel.css">
+</head>
+
+<body>
+    <header>
+        <!------------------------------------- nav ---------------------------------------------------->
+        <nav class="navbar navbar-expand-lg bg-body-white m-0 p-0 py-2">
+            <div class="container ">
+                <a class="navbar-brand logo m-0 p-0" href="#"><img src="./images/logo.png" alt="brand logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  me-2" id="navbarNavDropdown">
+                    <ul class="navbar-nav ms-auto">
+                        <li><a class="nav-link active" aria-current="page" href="#">Philosophy</a></li>
+                        <li><a class="nav-link" href="#">Asset Classes</a></li>
+                        <li><a class="nav-link" href="#">About Us</a> </li>
+                    </ul>
+                    <a href="#" class="btn btn_grey">Contact us</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!------------------------------------------ banner --------------------------------------------------->
+        <section class="banner ">
+            <div class="container">
+                <div class="banner_content ">
+                    <div class="banner_body">
+                        <h1 class="banner_heading pt-5">Beacon One Capital <br> Where Vision Meets Opportunity.</h1>
+                        <p class="banner_text">At Beacon One Capital, we don't just invest in properties—we transform
+                            them.
+                            From breathing new life into rundown spaces to building cutting-edge developments, we turn
+                            underutilized assets into dynamic centers for business and community growth. We're not just
+                            revitalizing properties—we're fueling the local economy, creating jobs, and helping
+                            communities thrive.
+                        </p>
+                        <div class="button">
+                            <a href="#" class="btn btn_violet">Contact us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--------------------------------------- potential ------------------------------------->
+        <section class="potential section_padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 px-5">
+                        <h3 class="potential_section_heading">Unlock the potential of your property.</h3>
+                        <img class="first img-fluid" src="./images/un_potential1.png" alt="img1">
+                    </div>
+                    <div class="col-md-6 px-5">
+                        <img class="second img-fluid" src="./images/un_potential2.png" alt="img2">
+                        <p class="potential_text mb-5 section_text">At Beacon One Capital, we're more than just
+                            investors—we're community builders. Over the
+                            years, we've focused on creating spaces where businesses can flourish and communities can
+                            grow. Our projects span the Northeast, Midwest, and Southeast, where we work hand-in-hand
+                            with local businesses, contractors, and investors to transform properties and shape the
+                            future of commercial real estate.</p>
+                        <a href="#" class="btn btn_violet mt-5">Get in touch today!</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------------- card ---------------------------------------->
+
+        <section class="py-5 bg-body-tertiary">
+            <div class="container">
+                <!-- Heading -->
+                <div class="text-center mb-5">
+                    <h2 class="heading">
+                        Let's build <br>
+                        <span class="heading">something extraordinary together.</span>
+                    </h2>
+                </div>
+                <div class="  row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./images/cardimg1.png" class="img-fluid" alt="card1">
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 rounded-3" style="background:#EAE4EA;">
+                            <div class="card_text p-3">
+                                <h5 class="fw-bold">Lorem Ipsum Is</h5>
+                                <p class="section_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy text</p>
+                                <a href="#" class="text-decoration-none fw-semibold text-dark">Contact Us →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./images/cardimg2.png" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 rounded-3" style="background:#AA6AAA;">
+                            <div class="card_text p-3 text-white">
+                                <h5 class="fw-bold">Lorem Ipsum Is</h5>
+                                <p class="section_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy text</p>
+                                <a href="#" class="text-decoration-none fw-semibold text-white">Contact Us →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 rounded-3" style="background:#AA6AAA;">
+                            <div class="card_text p-3 text-white">
+                                <h5 class="fw-bold">Lorem Ipsum Is</h5>
+                                <p class="section_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy text</p>
+                                <a href="#" class="text-decoration-none fw-semibold text-white">Contact Us →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./images/cardimg3.png" class="img-fluid" alt="card3">
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 rounded-3" style="background:#EAE4EA;">
+                            <div class="card_text p-3">
+                                <h5 class="fw-bold">Lorem Ipsum Is</h5>
+                                <p class="section_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry. Lorem Ipsum has been the industry's standard dummy text</p>
+                                <a href="#" class="text-decoration-none fw-semibold text-dark">Contact Us →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 8 -->
+                    <div class="col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./images/cardimg4.png" class="img-fluid" alt="card4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------------------- testimonial ---------------------------------------------->
+        <!-- <section class="testimonial-section py-5">
+            <div class="container text-center">
+                <p class="section-badge">Testimonials</p>
+                <h2 class="section-title">What people say about Us</h2>
+
+                
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="testimonial-content">
+                                <div class="d-flex justify-content-center mb-4">
+                                    <img src="./images/Group 112.png"
+                                        class="testimonial-img active-img" alt="user">
+                                </div>
+                                <p class="testimonial-text">
+                                    I was planning on doing a DIY project at home since I had more time nowadays and
+                                    didn't want people visiting my home for health concerns. C-Line experts ordered the
+                                    materials, walked me step by step on what to do. Whenever I got stuck, I just did
+                                    the Quick call and an expert helped me solve that issue in minutes! I saved $2400 on
+                                    my project and learned a new skill!
+                                </p>
+                                <h6 class="testimonial-name">Rita Brown</h6>
+                                <p class="testimonial-role">VP Marketing at Bowl</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section> -->
+        <section class="testimonial-section py-5">
+            <div class="container text-center">
+
+                <!-- Heading -->
+                <p class="section-badge">Testimonials</p>
+                <h2 class="section-title">What people say about Us</h2>
+                <!-- left arrow -->
+                <button class="arrow-btn left-arrow" id="prevBtn">
+                    <img src="./images/right arrow.png" alt="prev">
+                </button>
+                <!-- Profile Row -->
+                <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap mb-4">
+                    <img src="./images/client1.png" class="testimonial-img" alt="user1">
+                    <img src="./images/client2.png" class="testimonial-img" alt="user2">
+                    <img src="./images/client3.png" class="testimonial-img active-img" alt="user3">
+                    <img src="./images/client4.png" class="testimonial-img" alt="user4">
+                    <img src="./images/client5.png" class="testimonial-img" alt="user5">
+                </div>
+
+                <!-- Right Arrow -->
+                <button class="arrow-btn right-arrow" id="nextBtn">
+                    <img src="./images/left arrow.png" alt="next">
+                </button>
+                <!-- Testimonial Text -->
+                <p class="testimonial-text">
+                    I was planning on doing a DIY project at home since I had more time nowadays and didn't want people
+                    visiting my home for health concerns.
+                    C-Line experts ordered the materials, walked me step by step on what to do. Whenever I got stuck, I
+                    just did the Quick call and an expert helped me solve that issue in minutes!
+                    I saved $2400 on my project and learned a new skill!
+                </p>
+
+                <h6 class="testimonial-name">Rita Brown</h6>
+                <p class="testimonial-role">VP Marketing at Bowl</p>
+            </div>
+        </section>
+    </main>
+    <!-- ------------------------------------------Get in Touch------------------ -->
+    <footer class=" bg-dark  rounded-5">
+        <section class="get-in-touch ">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="contact d-flex flex-column flex-md-row justify-content-between align-items-center p-4 rounded-3"
+                            style="background:#8A737D;">
+                            <!-- Text -->
+                            <h3 class="text-white mb-3 mb-md-0">Get In Touch With Us</h3>
+                            <a href="#"><img src="./images/flow.png" alt="arrow"></a>
+
+                            <!-- Button -->
+                            <a href="#contact" class="btn btn-light rounded-pill px-4">
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer  text-white">
+            <div class="container ">
+                <div class="row">
+                    <div class="col-lg-3 mb-5">
+                        <img src="./images/footer_logo.png" alt="brand logo">
+                    </div>
+                    <div class="col-lg-3 mb-5">
+                        <p class="footer_heading">Quick links</p>
+                        <ul class="p-0 footer_list">
+                            <li><a href="#">Philosophy</a></li>
+                            <li><a href="#">Asset Classes</a></li>
+                            <li><a href="#">About US</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 mb-5">
+                        <p class="footer_heading">Additional links</p>
+                        <ul class="p-0 footer_list">
+                            <li><a href="#">Terms of use</a></li>
+                            <li><a href="#">Terms and Conditions</a></li>
+                            <li><a href="#">Privacy policy</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 mb-5">Subscribe our newsletter</p>
+                        <p class="mb-4 footer_tag">Get updates on new jobs</p>
+                        <div class=" bg-transparent border-1 email rounded mb-3">
+                            <div class="email_content mb-4 d-flex">
+                                <img src="./images/email.png" alt="" class="me-2">
+                                <input type="text" name="email" id="email" placeholder="Enter your Email"
+                                    class="input_border bg-transparent">
+                                <a href="#" class="btn  footer_btn_padding me-4"><img src="./images/input_btn.png"
+                                        alt="input submit button"></a>
+                            </div>
+                        </div>
+                        <ul class="d-flex m-0 align-item-center">
+                            <li><a href="#"><img src="./images/icon1.png" alt="twitter" class="mx-3"></a></li>
+                            <li><a href="#"><img src="./images/icon2.png" alt="instagram" class="mx-3"></a></li>
+                            <li><a href="#"><img src="./images/icon3.png" alt="linkedin" class="mx-3"></a></li>
+                            <li><a href="#"><img src="./images/icon4.png" alt="facebook" class="mx-3"></a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="text-white">
+        <div class="container footer_lower">
+            <div class="row text-center">
+                <div class="col">
+                    <p class="footer_lower_heading justify-content-center text-white">© 2024 . <a
+                            href="./index.html">Beacon One Capital</a>. All rights
+                        Reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-------------------------------------------- popper js cdn --------------------------------------------------->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"
+        integrity="sha512-2rNj2KJ+D8s1ceNasTIex6z4HWyOnEYLVC3FigGOmyQCZc2eBXKgOxQmo3oKLHyfcj53uz4QMsRCWNbLd32Q1g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!------------------------------------------- bootstrap js cdn ---------------------------------------------------->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"></script>
+
+
+
+    <!------------------------------------------- aos ------------------------------------------------------->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <!------------------------------------------------- Swiper JS ------------------------------------------------------>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!------------------------------------------------- js link --------------------------------------------------------->
+    <script src="./js/index.js"></script>
+
+</body>
+
+</html>
